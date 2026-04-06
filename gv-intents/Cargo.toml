@@ -1,0 +1,25 @@
+[package]
+name = "gv-intents"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+description = "Intent protocol engine for Graviton (UniswapX, CoW, Across)"
+repository = "https://github.com/kisca-io/graviton-core"
+homepage = "https://graviton.dev"
+keywords = ["mev", "ethereum", "defi", "intents", "blockchain"]
+categories = ["cryptography::cryptocurrencies"]
+readme = "../graviton-core-README.md"
+
+[dependencies]
+gv-types = { workspace = true }
+sf-core = { workspace = true }
+alloy = { workspace = true }
+reqwest = { workspace = true }
+tokio = { workspace = true }
+async-trait = { workspace = true }
+tracing = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

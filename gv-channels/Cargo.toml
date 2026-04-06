@@ -1,0 +1,30 @@
+[package]
+name = "gv-channels"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+description = "MEV protection channel implementations for Graviton"
+repository = "https://github.com/kisca-io/graviton-core"
+homepage = "https://graviton.dev"
+keywords = ["mev", "ethereum", "defi", "protection", "blockchain"]
+categories = ["cryptography::cryptocurrencies"]
+readme = "../graviton-core-README.md"
+
+[dependencies]
+gv-types = { workspace = true }
+sf-core = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+async-trait = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true }
+reqwest = { workspace = true }
+chrono = { workspace = true }
+base64 = { workspace = true }
+alloy = { workspace = true, features = ["signers", "signer-local"] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util"] }
+
+[lints]
+workspace = true

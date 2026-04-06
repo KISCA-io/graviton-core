@@ -1,0 +1,32 @@
+[package]
+name = "gv-cli"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+description = "Command-line interface for the Graviton MEV protection engine"
+repository = "https://github.com/kisca-io/graviton-core"
+homepage = "https://graviton.dev"
+keywords = ["mev", "ethereum", "defi", "cli", "blockchain"]
+categories = ["cryptography::cryptocurrencies"]
+readme = "../graviton-core-README.md"
+
+[[bin]]
+name = "graviton"
+path = "src/main.rs"
+
+[dependencies]
+gv-types = { workspace = true }
+gv-channels = { workspace = true }
+gv-router = { workspace = true }
+sf-core = { workspace = true }
+tokio = { workspace = true }
+clap = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+chrono = { workspace = true }
+
+[lints]
+workspace = true

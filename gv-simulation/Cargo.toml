@@ -1,0 +1,24 @@
+[package]
+name = "gv-simulation"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+description = "REVM-based MEV risk simulation for Graviton"
+repository = "https://github.com/kisca-io/graviton-core"
+homepage = "https://graviton.dev"
+keywords = ["mev", "ethereum", "defi", "simulation", "blockchain"]
+categories = ["cryptography::cryptocurrencies"]
+readme = "../graviton-core-README.md"
+
+[dependencies]
+gv-types = { workspace = true }
+sf-core = { workspace = true }
+alloy = { workspace = true }
+tokio = { workspace = true }
+async-trait = { workspace = true }
+tracing = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

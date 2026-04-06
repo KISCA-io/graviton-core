@@ -1,0 +1,22 @@
+[package]
+name = "gv-types"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+description = "Core types for the Graviton MEV protection engine"
+repository = "https://github.com/kisca-io/graviton-core"
+homepage = "https://graviton.dev"
+keywords = ["mev", "ethereum", "defi", "protection", "blockchain"]
+categories = ["cryptography::cryptocurrencies"]
+readme = "../graviton-core-README.md"
+
+[dependencies]
+sf-core = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+
+[lints]
+workspace = true
